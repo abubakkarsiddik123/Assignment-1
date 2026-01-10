@@ -173,4 +173,57 @@ div .menu a{
     color: #627382;
     line-height: 20px;
   }
+ .brain{
+  margin: 120px;
+ }
+  .brain-container{
+  width: 85%;
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  }
+
+  .brain-container .brain-logo{
+   width: 600px;
+   height: 600px;
+   border-radius: 12px;
+  }
+
+  .brain-container .brain-heading{
+    width: 700px;
+    height:460px ;
+    padding: 70px 0;
+  }
+
+  .brain-heading h5{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #469165;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .brain-heading h2{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: auto;
+    color: #001931;
+    margin-bottom: 16px;
+    text-transform: capitalize;
+  }
+  .brain-heading p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+    margin-bottom: 16px;
+  }
+  .brain-heading ul li{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #001931;
+    margin-bottom: 16px;
+    list-style: none;
+  }
 
