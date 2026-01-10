@@ -114,3 +114,63 @@ div .menu a{
 .banner .banner-containt h1 .green-color{
   color: #30B868;
 }
+
+ .note .note-container{
+    width: 85%;
+  max-width: 1360px;
+  margin: 0 auto;
+  /* text-align: center; */
+}
+
+
+.section-heading{
+  max-width: 1360px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+  .section-heading h2{
+    font-size: 48px;
+    margin-bottom: 16px;
+  }
+
+ .section-heading p{
+  font-size: 16px;
+  line-height: 20px;
+ }
+ .note .note-container .note-box{
+  display: flex;
+  gap: 24px;
+ }
+
+ .note-box .note-card{
+  padding: 24px;
+  max-width: 322px;
+  box-shadow: 0 0 8px 0 #0000003d;
+
+
+ }
+
+ .note-card img{
+  max-width: 32px;
+  margin-bottom: 16px;
+  background-color: #F95555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+ }
+
+ .note-card h3{
+  font-size: 24px;
+  color: #001931;
+  margin-bottom: 16px;
+  font-weight: 500;
+ }
+
+  .note-card p{
+    font-size: 16px;
+    color: #627382;
+    line-height: 20px;
+  }
+
