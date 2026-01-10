@@ -54,3 +54,63 @@ div .menu a{
   text-decoration: none;
   font-weight: 500;
 }
+
+/* .banner{
+  background-image: url("./B13-A01-Knowledge-Vault/assets/hero-bg.png");
+
+} */
+
+.banner{
+  /* border: 1px solid red; */
+  background-image: url("./B13-A01-Knowledge-Vault/Sections/Banner.png");
+  display: flex;
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  align-items: center;
+  text-align: center;
+
+
+  
+
+}
+
+.banner .banner-containt{
+  width: 85%;
+  max-width: 1360px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.banner .banner-containt .banner-head{
+  background-color: #FFFFFF;
+  border-radius: 1000px;
+  width: 229px;
+  height: 35px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+
+  
+}
+.banner .banner-containt h2{
+  font-size: 16px;
+  font-weight: 500;
+  color: #469165;
+  padding: 8px 12px 8px 34px;
+}
+
+.banner .banner-containt h1{
+  font-size: 72px;
+  font-weight: bold;
+  line-height: 84px;
+  color: #FFFFFF;
+  /* margin: 51px 295px 160px 295px; */
+  margin-bottom: 160px;
+
+}
+
+.banner .banner-containt h1 .green-color{
+  color: #30B868;
+}
